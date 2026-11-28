@@ -40,4 +40,4 @@ More projects coming soon!
 
 ---
 
-*Learning, building, and growing one project at a time.* ✨
+*Learning, building, and growing one project at a time.* 
